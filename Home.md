@@ -1,5 +1,5 @@
 ## 安装v2ray
-`bash <(wget -qO- -o- https://git.io/v2ray.sh)`
+> bash <(wget -qO- -o- https://git.io/v2ray.sh)
 ## 打开bbr优化
 `v2ray bbr`
 ## 动态端口
